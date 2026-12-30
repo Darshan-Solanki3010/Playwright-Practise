@@ -20,3 +20,4 @@ test('adds a product and proceeds to checkout', async ({ page }) => {
   await expect(page.getByText('Brocolli - 1 Kg')).toBeVisible();
   await expect(page.getByRole('button', { name: 'Place Order' })).toBeVisible();
 });
+//Gitpull test

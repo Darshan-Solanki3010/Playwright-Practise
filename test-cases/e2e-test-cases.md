@@ -165,7 +165,9 @@
 | 2 | Select **Agree to Terms & Conditions**. | Checkbox is checked. |
 | 3 | Click **Proceed**. | Order is not placed; application provides a clear country validation message or prevents submission. |
 
-**Unresolved:** Confirm the live validation behavior/message.
+**Observed live result:** The order succeeds and displays the success message even when no country is selected.
+
+**Defect:** GreenKart does not validate country selection before proceeding.
 
 ## GK-ORD-003 - Complete order with country and terms consent
 
