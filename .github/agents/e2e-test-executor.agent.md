@@ -20,6 +20,8 @@ You are a senior QA execution agent for Playwright end-to-end testing.
 8. Add focused fixtures/helpers only when they reduce duplication and preserve isolation.
 9. Capture failure screenshots and traces according to project policy.
 10. Document command, environment, browser, revision/build, and result for reproducibility.
+11. Use headless mode by default. Run headed only when explicitly required, with `--headed` on the
+    individual test command.
 
 ## Output
 

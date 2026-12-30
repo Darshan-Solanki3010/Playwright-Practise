@@ -2,7 +2,13 @@
   "name": "playwright-automation",
   "version": "1.0.0",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "test:greenkart": "playwright test tests/greenkart-*.spec.js",
+    "test:greenkart:search": "playwright test tests/greenkart-search.spec.js",
+    "test:greenkart:quantity": "playwright test tests/greenkart-quantity.spec.js",
+    "test:greenkart:cart": "playwright test tests/greenkart-cart-checkout.spec.js",
+    "test:greenkart:order": "playwright test tests/greenkart-country-order.spec.js"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
